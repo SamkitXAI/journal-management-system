@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package unique-identifier="articleid" version="2.0" xmlns="http://www.idpf.org/2007/opf">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf" >
+    <meta name="cover" content="cover-image" />
+    <dc:title>Clinical and Epidemiological Profile of Musculoskeletal Disabled Patients Visiting the Physical Medicine and Rehabilitation Department: A Retrospective Study</dc:title>
+    <dc:language>en-us</dc:language>
+    <dc:identifier id="articleid" opf:scheme="ISBN">10.4103/amit.amit_109_24</dc:identifier>
+    <dc:creator opf:file-as="Kumar, Deepak" opf:role="aut">Kumar, Deepak; Biswas, Labani; Kumari, Kusum; Bhadauria, Mamta Shukla; Chellamuthu, Vasanth; Kalyani, Vasantha; Varshney, Saurabh</dc:creator>
+  </metadata>
+  <manifest>
+    <item id="toc" href="toc.ncx" media-type="application/x-dtbncx+xml" />
+    <item id="cover-image" href="images/cover.jpg" media-type="image/jpeg" />
+    <item id="coverpage" href="cover.html" media-type="application/xhtml+xml" />
+    <item id="article" href="article.html" media-type="application/xhtml+xml" />
+    <item id="image1" href="images/Original.01826208-202501000-00010.T1.jpeg" media-type="image/jpeg" />
+    <item id="image2" href="images/Original.01826208-202501000-00010.F1.jpeg" media-type="image/jpeg" />
+    <item id="image3" href="images/Original.01826208-202501000-00010.F2.jpeg" media-type="image/jpeg" />
+    <item id="image4" href="images/Original.01826208-202501000-00010.F3.jpeg" media-type="image/jpeg" />
+  </manifest>
+  <spine toc="toc">
+    <itemref idref="coverpage" linear="yes" />
+    <itemref idref="article" />
+  </spine>
+  <guide>
+    <reference type="cover" title="Cover Page" href="cover-image" />
+  </guide>
+</package>

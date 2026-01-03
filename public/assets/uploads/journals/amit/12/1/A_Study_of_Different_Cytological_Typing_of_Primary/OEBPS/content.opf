@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package unique-identifier="articleid" version="2.0" xmlns="http://www.idpf.org/2007/opf">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf" >
+    <meta name="cover" content="cover-image" />
+    <dc:title>A Study of Different Cytological Typing of Primary Bronchogenic Carcinoma and their Different Diagnostic Methods with Special Reference to Ultrasonography-guided Fine-needle Aspiration Cytology</dc:title>
+    <dc:language>en-us</dc:language>
+    <dc:identifier id="articleid" opf:scheme="ISBN">10.4103/amit.amit_10_25</dc:identifier>
+    <dc:creator opf:file-as="Pal, Amitava" opf:role="aut">Pal, Amitava; Banerjee, Saikat; Chaudhuri, Arunabha Datta; Karmakar, Debasish</dc:creator>
+  </metadata>
+  <manifest>
+    <item id="toc" href="toc.ncx" media-type="application/x-dtbncx+xml" />
+    <item id="cover-image" href="images/cover.jpg" media-type="image/jpeg" />
+    <item id="coverpage" href="cover.html" media-type="application/xhtml+xml" />
+    <item id="article" href="article.html" media-type="application/xhtml+xml" />
+    <item id="image1" href="images/Original.01826208-202501000-00009.F1.jpeg" media-type="image/jpeg" />
+    <item id="image2" href="images/Original.01826208-202501000-00009.T1.jpeg" media-type="image/jpeg" />
+    <item id="image3" href="images/Original.01826208-202501000-00009.T2.jpeg" media-type="image/jpeg" />
+    <item id="image4" href="images/Original.01826208-202501000-00009.T3.jpeg" media-type="image/jpeg" />
+    <item id="image5" href="images/Original.01826208-202501000-00009.F2.jpeg" media-type="image/jpeg" />
+    <item id="image6" href="images/Original.01826208-202501000-00009.F3.jpeg" media-type="image/jpeg" />
+    <item id="image7" href="images/Original.01826208-202501000-00009.F4.jpeg" media-type="image/jpeg" />
+    <item id="image8" href="images/Original.01826208-202501000-00009.F5.jpeg" media-type="image/jpeg" />
+    <item id="image9" href="images/Original.01826208-202501000-00009.F6.jpeg" media-type="image/jpeg" />
+    <item id="image10" href="images/Original.01826208-202501000-00009.T4.jpeg" media-type="image/jpeg" />
+    <item id="image11" href="images/Original.01826208-202501000-00009.F7.jpeg" media-type="image/jpeg" />
+    <item id="image12" href="images/Original.01826208-202501000-00009.T5.jpeg" media-type="image/jpeg" />
+  </manifest>
+  <spine toc="toc">
+    <itemref idref="coverpage" linear="yes" />
+    <itemref idref="article" />
+  </spine>
+  <guide>
+    <reference type="cover" title="Cover Page" href="cover-image" />
+  </guide>
+</package>

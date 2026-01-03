@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package unique-identifier="articleid" version="2.0" xmlns="http://www.idpf.org/2007/opf">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf" >
+    <meta name="cover" content="cover-image" />
+    <dc:title>Correlation between Mean Corpuscular Hemoglobin, Mean Corpuscular Hemoglobin Concentration, and Fetal Hemoglobin Levels in Sickle Cell Anemia Patients of Saurashtra Region in Gujarat</dc:title>
+    <dc:language>en-us</dc:language>
+    <dc:identifier id="articleid" opf:scheme="ISBN">10.4103/amit.amit_141_24</dc:identifier>
+    <dc:creator opf:file-as="Trivedi, Dhara P." opf:role="aut">Trivedi, Dhara P.; Mehta, Deval; Narayanan, Punithan; Bhimani, Pragati Kantibhai; Saradva, Nidhi; Ladani, Kruti; Gohil, Pruthvi</dc:creator>
+  </metadata>
+  <manifest>
+    <item id="toc" href="toc.ncx" media-type="application/x-dtbncx+xml" />
+    <item id="cover-image" href="images/cover.jpg" media-type="image/jpeg" />
+    <item id="coverpage" href="cover.html" media-type="application/xhtml+xml" />
+    <item id="article" href="article.html" media-type="application/xhtml+xml" />
+    <item id="image1" href="images/Original.01826208-202501000-00006.F1.jpeg" media-type="image/jpeg" />
+    <item id="image2" href="images/Original.01826208-202501000-00006.T1.jpeg" media-type="image/jpeg" />
+    <item id="image3" href="images/Original.01826208-202501000-00006.T2.jpeg" media-type="image/jpeg" />
+    <item id="image4" href="images/Original.01826208-202501000-00006.F2.jpeg" media-type="image/jpeg" />
+    <item id="image5" href="images/Original.01826208-202501000-00006.F3.jpeg" media-type="image/jpeg" />
+    <item id="image6" href="images/Original.01826208-202501000-00006.F4.jpeg" media-type="image/jpeg" />
+  </manifest>
+  <spine toc="toc">
+    <itemref idref="coverpage" linear="yes" />
+    <itemref idref="article" />
+  </spine>
+  <guide>
+    <reference type="cover" title="Cover Page" href="cover-image" />
+  </guide>
+</package>
